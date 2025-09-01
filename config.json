@@ -1,0 +1,90 @@
+{
+    "system": {
+        "name": "Human-Signal AI",
+        "version": "1.0.0",
+        "debug": false,
+        "log_level": "INFO"
+    },
+    "server": {
+        "host": "0.0.0.0",
+        "port": 8000,
+        "workers": 1
+    },
+    "camera": {
+        "device_id": 0,
+        "frame_width": 640,
+        "frame_height": 480,
+        "fps": 30,
+        "enable_recording": false,
+        "recording_path": "recordings/"
+    },
+    "vision": {
+        "face_detection": {
+            "enabled": true,
+            "confidence_threshold": 0.5,
+            "max_faces": 1
+        },
+        "pose_detection": {
+            "enabled": true,
+            "confidence_threshold": 0.5
+        },
+        "landmark_tracking": {
+            "enabled": true,
+            "smoothing_factor": 0.8
+        }
+    },
+    "cognitive": {
+        "analysis_interval": 1.0,
+        "baseline_calibration_time": 60,
+        "attention": {
+            "blink_threshold": 0.2,
+            "gaze_stability_threshold": 0.7,
+            "head_movement_threshold": 0.3
+        },
+        "fatigue": {
+            "eye_closure_threshold": 0.6,
+            "yawn_threshold": 0.5,
+            "head_droop_threshold": 0.4
+        },
+        "stress": {
+            "facial_tension_threshold": 0.6,
+            "rapid_movement_threshold": 0.5,
+            "posture_rigidity_threshold": 0.6
+        }
+    },
+    "alerts": {
+        "enabled": true,
+        "notification_sound": true,
+        "popup_alerts": true,
+        "email_alerts": false,
+        "thresholds": {
+            "attention": {
+                "low": 0.3,
+                "medium": 0.2,
+                "high": 0.1
+            },
+            "fatigue": {
+                "low": 0.6,
+                "medium": 0.7,
+                "high": 0.8
+            },
+            "stress": {
+                "low": 0.6,
+                "medium": 0.7,
+                "high": 0.8
+            }
+        }
+    },
+    "ui": {
+        "theme": "modern",
+        "refresh_rate": 10,
+        "chart_history_length": 100,
+        "enable_animations": true
+    },
+    "storage": {
+        "data_retention_days": 30,
+        "enable_logging": true,
+        "log_file": "logs/human_signal_ai.log",
+        "data_directory": "data/"
+    }
+}

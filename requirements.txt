@@ -1,0 +1,36 @@
+# Core Computer Vision & AI
+opencv-python
+mediapipe
+tensorflow
+numpy
+scikit-learn
+
+# Real-time Processing
+opencv-contrib-python
+
+# Web Framework & UI
+fastapi
+uvicorn[standard]
+websockets
+jinja2
+
+# Data Processing & Visualization
+pandas
+matplotlib
+plotly
+seaborn
+
+# Audio & Alert System
+pygame
+
+# Utilities
+python-multipart
+aiofiles
+python-dotenv
+pydantic
+
+# Development & Testing
+pytest
+pytest-asyncio
+black
+flake8
